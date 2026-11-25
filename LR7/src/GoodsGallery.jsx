@@ -1,41 +1,41 @@
 import GoodsCard from './GoodsCard';
-
+const base = import.meta.env.BASE_URL;
 const goods = [
   {
     id: 1,
     name: 'Ноутбук',
     price: 32000,
-    image: '/images/ноут.jpg',
+    image: `${base}images/ноут.jpg`,
   },
   {
     id: 2,
     name: 'Смартфон',
     price: 18000,
-    image: '/images/тф.jpg',
+    image: `${base}images/тф.jpg`,
   },
   {
     id: 3,
     name: 'Навушники',
     price: 2500,
-    image: '/images/навушники.jpg',
+    image: `${base}images/навушники.jpg`,
   },
   {
     id: 4,
     name: 'Планшет',
     price: 14000,
-    image: '/images/планшет.jpg',
+    image: `${base}images/планшет.jpg`,
   },
   {
     id: 5,
     name: 'Смартгодинник',
     price: 6500,
-    image: '/images/годинник.jpg',
+    image: `${base}images/годинник.jpg`,
   },
   {
     id: 6,
     name: 'Клавіатура',
     price: 1900,
-    image: '/images/клава.jpg',
+    image: `${base}images/клава.jpg`,
   },
 ];
 
@@ -59,3 +59,4 @@ function GoodsGallery() {
 }
 
 export default GoodsGallery;
+
