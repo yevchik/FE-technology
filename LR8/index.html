@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locksmith — Security Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайту -->
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">Locksmith<span>.</span></a>
+
+            <nav class="navigation" aria-label="Main navigation">
+                <a href="#home">HOME</a>
+                <a href="#services">ABOUT</a>
+                <a href="#services">SERVICES</a>
+                <a href="#about">WHY US</a>
+                <a href="#products">SHOP</a>
+                <a href="#contact">CONTACT</a>
+            </nav>
+
+            <a href="tel:+1234567890" class="header-phone">
+                123 456 78 90
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Головний банер -->
+        <section class="hero" id="home">
+            <div class="hero-overlay">
+                <p class="section-label">24/7 LOCKSMITHS</p>
+
+                <h1>
+                    We Provide Best Locksmith
+                    <br>
+                    Services All Over World
+                </h1>
+
+                <a href="#contact" class="btn btn-yellow">
+                    CONTACT US
+                </a>
+            </div>
+        </section>
+
+        <!-- Форма замовлення -->
+        <section class="quote-section" id="contact">
+            <div class="container">
+                <form class="quote-form">
+                    <h2>GET A QUOTE</h2>
+
+                    <input
+                        type="text"
+                        name="name"
+                        placeholder="Name"
+                        aria-label="Name"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Email"
+                        aria-label="Email"
+                        required
+                    >
+
+                    <select name="service" aria-label="Service" required>
+                        <option value="">Services</option>
+                        <option value="lock">Locksmith Services</option>
+                        <option value="safe">Safes & Locks</option>
+                        <option value="access">Access Control</option>
+                    </select>
+
+                    <button type="submit" class="btn btn-dark">
+                        GET A QUOTE
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Послуги -->
+        <section class="services section-padding" id="services">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-label">OUR SERVICES</p>
+                    <h2>SERVICES WE OFFER</h2>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon">🔑</div>
+                        <div>
+                            <h3>LOCKSMITH SERVICES</h3>
+                            <p>Professional locksmith services for your home and business.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🔒</div>
+                        <div>
+                            <h3>SAFES & LOCKS</h3>
+                            <p>High-quality locks and reliable security solutions.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🏠</div>
+                        <div>
+                            <h3>ACCESS CONTROL</h3>
+                            <p>Modern access control systems for maximum protection.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🛡️</div>
+                        <div>
+                            <h3>SECURITY DOORS</h3>
+                            <p>Strong and secure doors to keep your property safe.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">🚨</div>
+                        <div>
+                            <h3>ALARM SYSTEM</h3>
+                            <p>Reliable alarm systems for residential and office spaces.</p>
+                        </div>
+                    </article>
+
+                    <article class="service-card">
+                        <div class="service-icon">📹</div>
+                        <div>
+                            <h3>VIDEO SURVEILLANCE</h3>
+                            <p>Advanced video monitoring to protect your property.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Чому обирають нас -->
+        <section class="about section-padding" id="about">
+            <div class="container about-content">
+                <div class="about-images">
+                    <img src="images/security-camera.jpg" alt="Security camera">
+                    <img src="images/security-panel.jpg" alt="Security panel">
+                    <img src="images/door-lock.jpg" alt="Door lock">
+                    <img src="images/access-code.jpg" alt="Access control">
+                </div>
+
+                <div class="about-text">
+                    <p class="section-label">WHY CHOOSE US</p>
+                    <h2>WHY CHOOSE US?</h2>
+
+                    <p>
+                        Our professional locksmith team provides
+                        reliable security services for homes and businesses.
+                    </p>
+
+                    <ul>
+                        <li>Professional and experienced specialists</li>
+                        <li>Fast and reliable customer support</li>
+                        <li>High-quality security equipment</li>
+                        <li>Affordable prices and excellent service</li>
+                    </ul>
+
+                    <a href="#contact" class="btn btn-dark">
+                        GET IN TOUCH
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Статистика -->
+        <section class="statistics">
+            <div class="container statistics-grid">
+                <div class="stat-item">
+                    <span class="stat-icon">🔑</span>
+                    <h3>25K+</h3>
+                    <p>Happy Customers</p>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-icon">🌐</span>
+                    <h3>16</h3>
+                    <p>Years of Experience</p>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-icon">🛡️</span>
+                    <h3>28K+</h3>
+                    <p>Projects Completed</p>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-icon">🏅</span>
+                    <h3>36</h3>
+                    <p>Awards Won</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Магазин -->
+        <section class="products section-padding" id="products">
+            <div class="container">
+                <div class="products-heading">
+                    <div>
+                        <p class="section-label">OUR PRODUCTS</p>
+                        <h2>LOCKSMITH STORE</h2>
+                    </div>
+
+                    <a href="#products" class="btn-outline">VIEW ALL</a>
+                </div>
+
+                <div class="products-grid">
+                    <article class="product-card">
+                        <img src="images/product1.jpg" alt="Security camera">
+                        <h3>Security Camera</h3>
+                        <p>$85.00</p>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/product2.jpg" alt="Door cylinder">
+                        <h3>Door Cylinder</h3>
+                        <p>$45.00</p>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/product3.jpg" alt="Security cable">
+                        <h3>Security Cable</h3>
+                        <p>$25.00</p>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/product4.jpg" alt="Door lock">
+                        <h3>Door Lock</h3>
+                        <p>$70.00</p>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="images/product5.jpg" alt="Smart lock">
+                        <h3>Smart Lock</h3>
+                        <p>$120.00</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Locksmith. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
